@@ -1,0 +1,45 @@
+{
+  "disclaimer": "Este material es original y orientado a preparación. No reproduce contenido oficial CELPIP.",
+  "examOverview": {
+    "title": "CELPIP General Overview",
+    "sections": [
+      "Listening: 6 tipos de tareas con foco en ideas principales, detalle e intención.",
+      "Reading: comprensión de textos funcionales, informativos y argumentativos.",
+      "Writing: tareas de email y survey/response con estructura y tono apropiados.",
+      "Speaking: 8 tareas orales con preparación breve y respuesta cronometrada."
+    ]
+  },
+  "studyPlan": [
+    "Semana 1: Diagnóstico + fundamentos de Listening/Reading.",
+    "Semana 2: Writing Task 1 + Speaking templates.",
+    "Semana 3: Writing Task 2 + Speaking fluidez y desarrollo.",
+    "Semana 4: Simulacros integrales + revisión de errores recurrentes."
+  ],
+  "skills": {
+    "listening": {
+      "strategies": ["Predict before listening", "Take keyword notes", "Identify speaker intent"],
+      "commonErrors": ["Perder detalles numéricos", "Confundir opinión con hecho", "No revisar distractores"]
+    },
+    "reading": {
+      "strategies": ["Skim headings", "Scan for evidence", "Infer from context clues"],
+      "commonErrors": ["Leer todo con la misma velocidad", "Ignorar conectores", "No validar respuesta en texto"]
+    },
+    "writing": {
+      "prompts": [
+        "Write an email to your building manager requesting improved study spaces.",
+        "Respond to a survey about whether remote work should remain mandatory."
+      ]
+    },
+    "speaking": {
+      "prompts": [
+        "Describe a time you helped a new community member settle in.",
+        "Talk about whether public transportation should be free in major cities."
+      ]
+    }
+  },
+  "resources": [
+    { "title": "Plantilla Writing Task 1", "type": "guide" },
+    { "title": "Checklist de Speaking en 45s", "type": "checklist" },
+    { "title": "Banco de conectores de coherencia", "type": "vocabulary" }
+  ]
+}

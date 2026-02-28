@@ -1,0 +1,19 @@
+{
+  "entities": [
+    "users", "profiles", "study_plans", "skills", "lessons", "exercises", "prompts",
+    "practice_sessions", "writing_submissions", "speaking_submissions", "ai_feedback_results",
+    "mock_exams", "mock_exam_attempts", "progress_tracking", "bookmarks", "notes", "resources", "recommendations"
+  ],
+  "relations": [
+    "users 1-1 profiles",
+    "users 1-n practice_sessions",
+    "practice_sessions 1-n writing_submissions",
+    "practice_sessions 1-n speaking_submissions",
+    "writing_submissions 1-1 ai_feedback_results",
+    "speaking_submissions 1-1 ai_feedback_results",
+    "users 1-n progress_tracking",
+    "users 1-n bookmarks",
+    "users 1-n notes",
+    "mock_exams 1-n mock_exam_attempts"
+  ]
+}

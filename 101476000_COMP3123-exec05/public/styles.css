@@ -1,0 +1,16 @@
+:root { --bg:#f4f7fb; --card:#fff; --text:#0f172a; --muted:#475569; --accent:#2563eb; }
+body.dark { --bg:#020617; --card:#0f172a; --text:#e2e8f0; --muted:#94a3b8; --accent:#38bdf8; }
+*{box-sizing:border-box} body{font-family:Inter,Arial,sans-serif;background:var(--bg);color:var(--text);margin:0}
+.card{background:var(--card);border-radius:16px;padding:16px;box-shadow:0 8px 22px rgba(15,23,42,.08)}
+.btn{background:var(--accent);color:white;padding:10px 14px;border-radius:10px;border:none;text-decoration:none;cursor:pointer}
+.btn.secondary{background:transparent;color:var(--accent);border:1px solid var(--accent)}
+.landing{max-width:1024px;margin:24px auto;padding:12px}.hero h1{font-size:2rem}.badge{font-size:.8rem;color:var(--accent)}
+.grid{display:grid;gap:12px}.grid.two{grid-template-columns:repeat(auto-fit,minmax(220px,1fr))}
+.app-shell{display:grid;grid-template-columns:260px 1fr;gap:16px;padding:16px}
+.sidebar{position:sticky;top:16px;height:calc(100vh - 32px);overflow:auto;display:flex;flex-direction:column;gap:8px}
+.sidebar button{padding:10px;border:1px solid #cbd5e1;background:transparent;border-radius:8px;text-align:left;color:var(--text)}
+main{display:grid;gap:12px}.tab{display:none}.tab.active{display:block}
+textarea,input,select{width:100%;padding:10px;border-radius:8px;border:1px solid #cbd5e1;background:transparent;color:var(--text)}
+.metric{display:inline-block;margin-right:12px;padding:8px;border-radius:8px;background:rgba(37,99,235,.1)}
+.warning{font-size:.8rem;color:#f59e0b}
+@media (max-width:900px){.app-shell{grid-template-columns:1fr}.sidebar{position:static;height:auto}}

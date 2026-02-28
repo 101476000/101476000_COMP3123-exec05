@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CELPIP Mentor Pro - App</title>
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar card">
+      <h2>CELPIP Mentor Pro</h2>
+      <button data-tab="dashboard">Dashboard</button>
+      <button data-tab="onboarding">Onboarding</button>
+      <button data-tab="listening">Listening</button>
+      <button data-tab="reading">Reading</button>
+      <button data-tab="writing">Writing</button>
+      <button data-tab="speaking">Speaking</button>
+      <button data-tab="mock">Mock Test</button>
+      <button data-tab="resources">Resources</button>
+      <button data-tab="notes">Notas y Bookmarks</button>
+      <button data-tab="profile">Perfil</button>
+      <button id="toggleTheme">🌙 Dark mode</button>
+    </aside>
+
+    <main>
+      <section id="loginPanel" class="card">
+        <h3>Iniciar sesión</h3>
+        <form id="loginForm" class="grid two">
+          <input id="email" type="email" placeholder="email" required />
+          <input id="password" type="password" placeholder="password" required />
+          <button class="btn" type="submit">Entrar</button>
+        </form>
+      </section>
+
+      <section id="dashboard" class="tab card active"></section>
+      <section id="onboarding" class="tab card"></section>
+      <section id="listening" class="tab card"></section>
+      <section id="reading" class="tab card"></section>
+      <section id="writing" class="tab card"></section>
+      <section id="speaking" class="tab card"></section>
+      <section id="mock" class="tab card"></section>
+      <section id="resources" class="tab card"></section>
+      <section id="notes" class="tab card"></section>
+      <section id="profile" class="tab card"></section>
+    </main>
+  </div>
+
+  <script src="/app.js"></script>
+</body>
+</html>
